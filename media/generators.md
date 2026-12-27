@@ -25,6 +25,7 @@
 - **[Randoma11y](https://randoma11y.com)** - Get random, accessible color combinations.
 - **[HEX to LCH Color Converter](https://atmos.style/color-converter/hex-to-lch)** - Convert colors freely between HEX, RGB, HSL and LCH formats. Simple and fast.
 - **[HEX·P3](https://hexp3.com)** - Quickly convert your HEX colors to Display P3 color space.
+- **[HEX Opacity Calculator](https://z-ax.com/hexcolor/hex-opacity-calculator/)** - Turn a color and an opacity percentage into an 8-digit HEX code (#RRGGBBAA) and rgba(), with the full 0 to 100 percent alpha table.
 
 ## Typography
 
